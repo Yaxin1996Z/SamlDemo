@@ -36,5 +36,5 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Certificates (可选，如果不想公开测试证书)
-# certs/
+# Certificates
+certs/
